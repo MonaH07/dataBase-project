@@ -1,0 +1,12 @@
+*.pdf
+*.docx
+*.csv
+*.bak
+*.ldf
+*.zip
+.env
+evidencedb/
+BusinessRulesVerification.sql
+VerifyIndexes.sql
+Thumbs.db
+.DS_Store
