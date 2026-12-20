@@ -1,3 +1,5 @@
+```markdown
+
 \# StrokeRiskDB — Stroke Risk Screening \& Cohort Analytics Database
 
 
@@ -126,7 +128,9 @@ Run the scripts in exact numeric order (`F5` in SSMS):
 
 \* \*\*Title:\*\* Stroke Risk Prediction Dataset (`stroke\_risk\_prediction\_dataset.csv`)
 
-\* \*\*Author:\*\* Mobeen Fatima (`mobeenfatimah`)
-
 \* \*\*Source:\*\* \[Kaggle](https://www.kaggle.com/datasets/mobeenfatimah/stroke-risk-prediction-dataset) (accessed December 20, 2026)
+
+
+
+```
 
